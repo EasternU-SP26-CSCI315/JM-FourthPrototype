@@ -1,0 +1,46 @@
+[gd_scene load_steps=2 format=3 uid="uid://1svw2s8j0vvh"]
+
+[ext_resource type="Script" uid="uid://dk5ura6u3qssd" path="res://control.gd" id="1_0fbet"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchor_right = 0.9852431
+anchor_bottom = 1.0138888
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0fbet")
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -56.99994
+offset_bottom = -22.999939
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Button1" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Button 1
+"
+
+[node name="Button2" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Button 2
+"
+
+[node name="Button3" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Button 3
+"
+
+[connection signal="pressed" from="HBoxContainer/Button1" to="." method="_on_button_1_pressed"]
+[connection signal="pressed" from="HBoxContainer/Button2" to="." method="_on_losingButtonPress"]
+[connection signal="pressed" from="HBoxContainer/Button3" to="." method="_on_losingButtonPress"]
